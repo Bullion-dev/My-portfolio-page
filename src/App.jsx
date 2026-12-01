@@ -2,6 +2,8 @@ import './App.css'
 import Hero from './Components/Hero'
 import Projects from './Pages/Projects'
 import About from './Pages/About'
+import Stack from './Pages/Stack'
+
 
 function App() {
   return (
@@ -9,6 +11,7 @@ function App() {
       <Hero />
       <Projects />
       <About  />
+      <Stack />
     </main>
   )
 }
