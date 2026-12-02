@@ -3,7 +3,7 @@ import Hero from './Components/Hero'
 import Projects from './Pages/Projects'
 import About from './Pages/About'
 import Stack from './Pages/Stack'
-
+import Contact from './Pages/Contact'
 
 function App() {
   return (
@@ -12,6 +12,7 @@ function App() {
       <Projects />
       <About  />
       <Stack />
+      <Contact />
     </main>
   )
 }
