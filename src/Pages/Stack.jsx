@@ -4,12 +4,16 @@ const groups = [
     items: ["React", "Vite", "Tailwind CSS", "JavaScript", "HTML and CSS"],
   },
   {
-    title: "Back end (learning)",
+    title: "Back end",
     items: ["PHP", "SilverStripe", "REST APIs"],
   },
   {
     title: "Workflow",
     items: ["Git and GitHub", "Figma"],
+  },
+  {
+    title: "AppSec Tools",
+    items: ["SonarQube", "Snyk", "Burp Suite."],
   },
 ];
 

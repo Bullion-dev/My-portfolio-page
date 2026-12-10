@@ -46,7 +46,7 @@ function Projects() {
     : projects.filter((p) => (p.tags ?? []).includes(activeTag))
 
     return (
-    <section id="work" className="mt-20">
+    <section id="projects" className="mt-20">
       <h2 className="font-display text-5xl font-black sm:text-7xl">
         Projects
         <sup className="ml-2 align-super font-body text-sm font-normal text-accent">

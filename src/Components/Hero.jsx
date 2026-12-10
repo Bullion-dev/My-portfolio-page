@@ -32,7 +32,7 @@ function Hero() {
 
       <div className="max-w-xl">
         <p className="text-sm uppercase tracking-widest text-muted">
-          Front-End Developer · React · SilverStripe <br /> UI/UX Designer
+          Front-End Developer · React · SilverStripe <br /> UI/UX Designer <br /> AppSec Engineer
         </p>
         <h1 className="mt-4 font-display text-4xl sm:text-6xl font-bold">
           Samuel Tsigbey
@@ -52,7 +52,7 @@ function Hero() {
           View my projects{" "}
         </a>
         <a
-          href="#projects"
+          href="#about"
           className="transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent hover:border-accent hover:bg-fg hover:text-accent rounded-2xl bg-accent px-5 py-3 font-semibold text-fg"
         >
           About Me{" "}

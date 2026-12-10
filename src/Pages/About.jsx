@@ -1,7 +1,7 @@
 const facts = [
-  { label: "Role", value: "Front-end developer , UI/UX Designer" },
-  { label: "Focus", value: "React, Tailwind CSS, Figma" },
-  { label: "Learning", value: "PHP and SilverStripe" },
+  { label: "Role", value: "Front-end developer / AppSec Engineer / UI/UX Designer" },
+  { label: "Focus", value: "React / Tailwind CSS / Figma / PHP / SilverStripe /  SonarQube / Snyk / Burp Suite." },
+  
   { label: "Open to", value: "Working on high profile Projects" },
 ];
 
