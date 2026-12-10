@@ -20,8 +20,32 @@ function Hero() {
     return () => clearInterval(id);
   }, []); //[] = set this up once
 
+  // Write the mouse position onto the card as two CSS variables.
+  // No state is used, so React does not redraw on every mouse move.
+  function handlePointerMove(e) {
+    const card = e.currentTarget;
+    const rect = card.getBoundingClientRect();
+    card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+    card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+  }
+
+  // When the mouse leaves, remove them so the glow returns to its resting spot.
+  function handlePointerLeave(e) {
+    e.currentTarget.style.removeProperty("--mx");
+    e.currentTarget.style.removeProperty("--my");
+  }
+
   return (
-    <section className="border border-line bg-surface rounded-3xl p-6 sm:p-10">
+    <section
+      onPointerMove={handlePointerMove}
+      onPointerLeave={handlePointerLeave}
+      className="relative isolate overflow-hidden border border-line bg-surface rounded-3xl p-6 sm:p-10"
+    >
+      {/* decorative layers: faint dots, red dots near the cursor, and the glow */}
+      <div aria-hidden="true" className="hero-dots pointer-events-none absolute inset-0 -z-10" />
+      <div aria-hidden="true" className="hero-dots-lit pointer-events-none absolute inset-0 -z-10" />
+      <div aria-hidden="true" className="hero-glow pointer-events-none absolute inset-0 -z-10" />
+
       <div className="flex justify-between font-display font-black text-6xl sm:text-9xl leading-none text-accent mb-12">
         <span>{hours}</span>
         <p className="text-center font-body text-xs font-normal uppercase tracking-widest leading-relaxed text-muted">
@@ -60,13 +84,13 @@ function Hero() {
       </div>
 
       {/*
-    Hollow text: solid text has two parts you can control separately,
-     the fill (the colour inside the letters) and the stroke (an outline).
-    For hollow text, make the fill invisible and add a red outline.
+        Hollow text: solid text has two parts you can control separately,
+        the fill (the colour inside the letters) and the stroke (an outline).
+        For hollow text, make the fill invisible and add a red outline.
 
-    text-transparent                                -> makes the fill invisible
-    [-webkit-text-stroke:2px_var(--color-accent)]   -> draws a 2px outline in the accent red
-            */}
+        text-transparent                                -> makes the fill invisible
+        [-webkit-text-stroke:2px_var(--color-accent)]   -> draws a 2px outline in the accent red
+      */}
       <div className="flex justify-between font-display font-black text-6xl sm:text-9xl leading-none text-transparent [-webkit-text-stroke:2px_var(--color-accent)] mt-12 ">
         <span>{month}</span>
         <span>{day}</span>

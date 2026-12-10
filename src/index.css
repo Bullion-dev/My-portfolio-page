@@ -27,3 +27,20 @@ html {
     scroll-behavior: auto;
   }
 }
+
+/* faint dots across the whole card */
+.hero-dots {
+  background: radial-gradient(circle, rgb(255 255 255 / 0.16) 1.4px, transparent 2px) 0 0 / 46px 46px;
+}
+
+/* the same grid in red, but only visible near the cursor */
+.hero-dots-lit {
+  background: radial-gradient(circle, var(--color-accent) 2px, transparent 2.8px) 0 0 / 46px 46px;
+  -webkit-mask-image: radial-gradient(circle 230px at var(--mx, 50%) var(--my, 52%), #000 0%, transparent 100%);
+  mask-image: radial-gradient(circle 230px at var(--mx, 50%) var(--my, 52%), #000 0%, transparent 100%);
+}
+
+/* the soft red light under the cursor */
+.hero-glow {
+  background: radial-gradient(circle 340px at var(--mx, 50%) var(--my, 52%), rgb(255 43 28 / 0.3), rgb(255 43 28 / 0.08) 55%, transparent 75%);
+}
