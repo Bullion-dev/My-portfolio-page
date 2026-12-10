@@ -44,3 +44,13 @@ html {
 .hero-glow {
   background: radial-gradient(circle 340px at var(--mx, 50%) var(--my, 52%), rgb(255 43 28 / 0.3), rgb(255 43 28 / 0.08) 55%, transparent 75%);
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
