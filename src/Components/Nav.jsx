@@ -2,6 +2,7 @@ const links = [
   { label: "Projects", href: "#projects" },
   { label: "About", href: "#about" },
   { label: "Stack", href: "#stack" },
+  { label : "Contact", href: "#contact" },
 ];
 
 function Nav() {
