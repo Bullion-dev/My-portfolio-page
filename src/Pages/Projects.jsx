@@ -8,7 +8,7 @@ function Projects() {
       id: "seamstress",
       title: "Seamstress Management frontend",
       summary:
-        "A booking system with two sides. Guests browse rooms and reserve, while staff manage rooms and reservations from an admin area. The React front end connects to a PHP API and its database.follow this template",
+        "A booking system with two sides. Guests browse rooms and reserve, while staff manage rooms and reservations from an admin area. The React front end connects to a PHP API and its database.",
         tags: ['React', 'PHP', 'REST API'],
     },
     {
@@ -29,7 +29,7 @@ function Projects() {
       id: "food",
       title: "Food Website design(Figma)",
       summary:
-        "A booking system with two sides. Guests browse rooms and reserve, while staff manage rooms and reservations from an admin area. The React front end connects to a PHP API and its database.",
+        "A website design for a food business, created in Figma. It covers the menu, item pages and ordering flow, with a clean layout that works on both desktop and mobile. I designed the screens and the user flow before any code was written.",
         tags: [ 'Figma'],
     },
   ];
