@@ -8,7 +8,7 @@ function Projects() {
       id: "seamstress",
       title: "Seamstress Management frontend",
       summary:
-        "A booking system with two sides. Guests browse rooms and reserve, while staff manage rooms and reservations from an admin area. The React front end connects to a PHP API and its database.",
+        "Frontend UI for a seamstress management system built with React and Tailwind CSS. Features customer management, measurements, orders and fittings",
         tags: ['React', 'PHP', 'REST API'],
     },
     {
