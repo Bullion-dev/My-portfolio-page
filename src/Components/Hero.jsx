@@ -56,7 +56,7 @@ function Hero() {
 
       <div className="max-w-xl">
         <p className="text-sm uppercase tracking-widest text-muted">
-          Front-End Developer · React · SilverStripe <br /> UI/UX Designer <br /> AppSec Engineer
+          Front-End Developer · React · SilverStripe <br /> UI/UX Designer <br /> (Aspiring)AppSec Engineer
         </p>
         <h1 className="mt-4 font-display text-4xl sm:text-6xl font-bold">
           Samuel Tsigbey
